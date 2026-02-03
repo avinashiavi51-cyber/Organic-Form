@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RM Farms</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>RM Farms</h1>
+</header>
+
+<section class="product">
+  <div class="images">
+    <img id="mainImage" src="img1.jpg" class="main-img">
+    <div class="thumbs">
+      <img src="img1.jpg" onclick="changeImage(this)">
+      <img src="img2.jpg" onclick="changeImage(this)">
+      <img src="img3.jpg" onclick="changeImage(this)">
+      <img src="img4.jpg" onclick="changeImage(this)">
+      <img src="img5.jpg" onclick="changeImage(this)">
+    </div>
+  </div>
+
+  <div class="details">
+    <h2>Organic Farm Product</h2>
+
+    <label>Weight:</label>
+    <select id="weight">
+      <option value="">Select</option>
+      <option value="0.5kg - ₹60">1/2 Kg - ₹60</option>
+      <option value="1kg - ₹115">1 Kg - ₹115</option>
+      <option value="2kg - ₹210">2 Kg - ₹210</option>
+    </select>
+
+    <label>Quantity:</label>
+    <select id="quantity">
+      <option value="">Select</option>
+      <option>1</option>
+      <option>2</option>
+      <option>3</option>
+      <option>4</option>
+      <option>5</option>
+    </select>
+
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+</section>
+
+<section id="checkout" class="hidden">
+  <h2>Checkout</h2>
+
+  <input id="name" placeholder="Name">
+  <input id="phone" placeholder="Phone Number">
+  <textarea id="address" placeholder="Address"></textarea>
+
+  <button onclick="placeOrder()">Place Order</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
